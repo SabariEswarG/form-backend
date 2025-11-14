@@ -1,0 +1,3 @@
+DATASOURCE_URL=jdbc:mysql://localhost:3306/form
+DATASOURCE_UNAME=root
+DATASOURCE_WORD=Password
